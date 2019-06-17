@@ -20,3 +20,11 @@ What could've gone better? My work in github (messages, feedback, branches, code
 
 What am i going to do to improve this? Allocate more time to things that aren't code. I worry so much about making my code bug-free, neat and tidy that i completely forget my documentation and have to write everything last-minute.
 This is a major improvement point for me.
+
+# Tomas
+
+What went well?
+
+What could've gone better?
+
+What am i going to do to improve this?
