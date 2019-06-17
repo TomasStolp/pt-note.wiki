@@ -10,5 +10,7 @@ Every feature, fix and document has it's own branch. This ensures errors are kep
 Our branches use the following structure:
 "Type of branch"/"name of fix/feature/document"
 
+We also make use of a "dev" branch where we can push our working code before we merge it with the master branch which is live on heroku.
+
 # Routing
 At the start of our project, all of our routes and server-side javascript were in one file. This was a huge burden when it came to collaborating due to massive merge conflicts. After a few of said merge conflicts we decided to rewrite our code to use modular routes. This allowed collaborators to create their own seperate route files, which also kept errors manageable and our code much cleaner with fewer merge conflics. This proved to be one of the most valuable aids to our productivity.
