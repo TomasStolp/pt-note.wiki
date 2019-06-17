@@ -29,6 +29,9 @@ Everything went really well. The collaboration was hard because there was a big 
 I think I did really great because I learned a lot. I think that's even more impportant. I did my best and I even worked through the night and day. I was even at school on sunday the whole day to try to make the best out of it.
 
 What could've gone better?
-It was hard to devide the tasks because some people were still having issues with databases and basic things from the start. We tried to help out but at some point it takes so much time that you have to make hard desci
+It was hard to devide the tasks because some people were still having issues with databases and basic things from the start. We tried to help out but at some point it takes so much time that you have to make hard decisions. For the first time I was able to make those harder decisions and I'm proud of that. What could've gone better is understanding to branch flow in GIT and GITHub. At some point I understood it and the other moments I was back in the dessert of despair.
 
 What am i going to do to improve this?
+Next time start earlier with GIT Guides. Take more time for tutorials and ask more in Slack.
+I felt afraid to ask questions sometimes and i've learned that nobody really cares, there are no stupid questions and if someone thinks so, it's their problem.
+I'm looking forward to another tech project and i'm gonna go on with Nodejs for fun.
