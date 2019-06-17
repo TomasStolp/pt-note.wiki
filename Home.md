@@ -1,4 +1,4 @@
-# About note
+# Note
 
 <img width="142" alt="Screen Shot 2019-06-17 at 11 23 36" src="https://user-images.githubusercontent.com/45427711/59593522-65728480-90f2-11e9-9b55-230941daa313.png">
 
