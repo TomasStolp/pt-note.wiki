@@ -12,3 +12,11 @@ I was not aware of.
 # Rick Chardet
 
 This project was quite a challenge for me. A combination of getting used to the github workflow, some nasty merge conflicts due to all of the server-side code being in one file made this a very time-consuming semester. 
+Even though this was definitely the hardest project of my CMD career to date, the difficulty also made it the most satisfying. 
+
+What went well? I definitely gave this project my best shot, and i can safely say this is the most motivated i've ever been in my short career as a CMD'er. This project made me realize the tech direction is definitely the way i want to go in the upcoming years. 
+
+What could've gone better? My work in github (messages, feedback, branches, code comments, documentation) could use a lot more attention. It's definitely servicable, but not up to my standard. This makes it harder for other contributers to use and edit my code. 
+
+What am i going to do to improve this? Allocate more time to things that aren't code. I worry so much about making my code bug-free, neat and tidy that i completely forget my documentation and have to write everything last-minute.
+This is a major improvement point for me.
