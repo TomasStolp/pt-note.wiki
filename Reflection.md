@@ -8,3 +8,7 @@ I am ashamed that I could not contribute much of anything to the team. I only st
 shame a week before the team assesment. This was obviously too late to do anything. Tomas and Ramon helped me 
 with fixing my errors in my backend and Rick helped me with using git bash, he gave me very usefull tips that
 I was not aware of.
+
+# Rick Chardet
+
+This project was quite a challenge for me. A combination of getting used to the github workflow, some nasty merge conflicts due to all of the server-side code being in one file made this a very time-consuming semester. 
