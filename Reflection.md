@@ -1,3 +1,10 @@
 # Robyn Smith
 
 The last week we all worked really hard on this project. Nevertheless I’m not really proud of my work, because I know I can do better. Normally I am the one that works the hardest on any project, But this time almost all the credits should go to Tomas and Rick. Because of my work schedule I wasn’t able to fully commit to this project. But excuses aside I am proud that I asked for help when I needed some and I did learn a lot because of this help form Ramon.
+
+# Aidan Omwando
+I did not function well during this project, this is because I did not have any motivation to do anything. 
+I am ashamed that I could not contribute much of anything to the team. I only started to get motivated by
+shame a week before the team assesment. This was obviously too late to do anything. Tomas and Ramon helped me 
+with fixing my errors in my backend and Rick helped me with using git bash, he gave me very usefull tips that
+I was not aware of.
