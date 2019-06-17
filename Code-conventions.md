@@ -8,3 +8,8 @@ Why we chose for ES5:
 * Everyone in our team knows how to write ES5
 * Converting our code to ES6 would take too much time
 
+### Style
+* We use tabs instead of spaces
+* We use double quotes
+* We don't use ;
+* We properly indent our code to maintain legibility
