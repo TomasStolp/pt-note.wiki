@@ -24,7 +24,11 @@ This is a major improvement point for me.
 # Tomas
 
 What went well?
+Everything went really well. The collaboration was hard because there was a big big contrast in skill and motivation levels. Everyone had the intention to make it, but I want to specifically thank Rick for staying beside me and for the effort and hard work. The remaining teammember had the intention but honestly Rick and I did the hardest and most work. No disrespect.
+
+I think I did really great because I learned a lot. I think that's even more impportant. I did my best and I even worked through the night and day. I was even at school on sunday the whole day to try to make the best out of it.
 
 What could've gone better?
+It was hard to devide the tasks because some people were still having issues with databases and basic things from the start. We tried to help out but at some point it takes so much time that you have to make hard desci
 
 What am i going to do to improve this?
